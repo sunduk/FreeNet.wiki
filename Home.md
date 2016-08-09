@@ -7,4 +7,4 @@
 ![](https://github.com/sunduk/FreeNet/blob/master/test_result/20160808_before.png?raw=true)
 
 코드 수정 후(불필요한 복사, 락 제거)
-![](https://github.com/sunduk/FreeNet/blob/master/test_result/20160808_before.png?raw=true)
+![](https://github.com/sunduk/FreeNet/blob/master/test_result/20160808_after.png?raw=true)
