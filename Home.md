@@ -4,7 +4,9 @@
 * 테스트 클라이언트 프로그램 출처 : http://www.cgcii.co.kr/index.php?mid=board_eLHH13&document_srl=1936
 
 코드 수정 전
-![](https://github.com/sunduk/FreeNet/blob/master/test_result/20160808_before.png?raw=true)
+![](https://github.com/sunduk/FreeNet/blob/master/test_result/20160808_before_01.png?raw=true)
+![](https://github.com/sunduk/FreeNet/blob/master/test_result/20160808_before_02.png?raw=true)
 
 코드 수정 후(불필요한 복사, 락 제거)
-![](https://github.com/sunduk/FreeNet/blob/master/test_result/20160808_after.png?raw=true)
+![](https://github.com/sunduk/FreeNet/blob/master/test_result/20160808_after_01.png?raw=true)
+![](https://github.com/sunduk/FreeNet/blob/master/test_result/20160808_after_02.png?raw=true)
